@@ -1,0 +1,26 @@
+id,categoria,cidade,quantidade,valor_unitario,nota_avaliacao,status,valor_total
+1,Periféricos,Belo Horizonte,15,495.62,3.9,Em análise,7434.3
+2,Livros,Belo Horizonte,7,454.69,3.2,Em análise,3182.83
+3,Software,Rio de Janeiro,12,817.97,3.7,Concluído,9815.64
+4,Livros,Curitiba,8,721.74,4.3,Concluído,5773.92
+5,Livros,Curitiba,15,641.54,4.3,Em análise,9623.1
+6,Acessórios,Belo Horizonte,3,470.25,4.2,Em análise,1410.75
+7,Software,Curitiba,14,509.07,3.5,Em análise,7126.98
+8,Software,Curitiba,17,821.34,4.1,Pendente,13962.78
+9,Software,São Paulo,4,525.8,3.8,Pendente,2103.2
+10,Livros,Belo Horizonte,18,252.7,4.9,Pendente,4548.6
+11,Periféricos,Porto Alegre,8,269.43,4.7,Concluído,2155.44
+12,Software,Belo Horizonte,4,161.35,4.4,Pendente,645.4
+13,Livros,Porto Alegre,2,37.9,3.5,Concluído,75.8
+14,Acessórios,São Paulo,6,374.31,3.5,Concluído,2245.86
+15,Periféricos,Rio de Janeiro,10,350.78,3.1,Pendente,3507.8
+16,Acessórios,Curitiba,4,267.13,4.4,Pendente,1068.52
+17,Periféricos,São Paulo,18,36.62,3.2,Pendente,659.16
+18,Livros,Curitiba,12,189.04,3.9,Em análise,2268.48
+19,Eletrônicos,Rio de Janeiro,2,611.86,3.4,Pendente,1223.72
+20,Periféricos,Rio de Janeiro,10,676.89,4.8,Em análise,6768.9
+21,Acessórios,São Paulo,4,524.92,4.0,Concluído,2099.68
+22,Livros,Rio de Janeiro,14,789.2,4.1,Em análise,11048.8
+23,Periféricos,Porto Alegre,16,562.14,4.4,Pendente,8994.24
+24,Eletrônicos,Rio de Janeiro,15,779.84,3.3,Concluído,11697.6
+25,Eletrônicos,Curitiba,8,726.28,4.2,Concluído,5810.24
